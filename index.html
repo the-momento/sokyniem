@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Sổ Kỷ Niệm lưu giữ và đăng tải ảnh kỷ niệm bản thân, cặp đôi và gia đình theo phong cách tạp chí biên tập nổi bật."
+    />
+    <meta property="og:title" content="Sổ Kỷ Niệm — Bản Thân, Cặp Đôi &amp; Gia Đình" />
+    <meta
+      property="og:description"
+      content="Lưu lại từng khoảnh khắc đáng nhớ của riêng mình, của hai đứa, và của cả gia đình."
+    />
+    <meta property="og:image" content="/src/assets/images/mem_couple_dalat_1798262047897.jpg" />
+    <title>Sổ Kỷ Niệm — Bản Thân, Cặp Đôi &amp; Gia Đình</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@62.5..125,400..900&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Mynerve&display=swap"
+    />
+    <script>
+      document.documentElement.dataset.theme = 'poster'
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="spreads.css" />
+    <link rel="stylesheet" href="proofs.css" />
+    <link rel="stylesheet" href="editorial.css" />
+    <link rel="stylesheet" href="grids.css" />
+    <link rel="stylesheet" href="memory.css" />
+    <link rel="stylesheet" href="themes.css" />
+    <script defer src="letters.js"></script>
+    <script defer src="projects.js"></script>
+    <script defer src="themes.js"></script>
+    <script defer src="storage.js"></script>
+    <script defer src="grids.js"></script>
+    <script defer src="editorial.js"></script>
+    <script defer src="proofs.js"></script>
+    <script defer src="spreads.js"></script>
+    <script defer src="studio.js"></script>
+    <script defer src="circle.js"></script>
+    <script defer src="portfolio.js"></script>
+  </head>
+  <body>
+    <div id="app-bg-layer" aria-hidden="true">
+      <div class="app-bg-img"></div>
+      <div class="app-bg-scrim"></div>
+    </div>
+    <canvas id="ambient-particles" class="ambient-particles" aria-hidden="true"></canvas>
+    <div id="moon-glow-overlay" aria-hidden="true"></div>
+    <audio id="bg-audio" loop preload="metadata"></audio>
+    <div id="intro" aria-hidden="true" hidden></div>
+    <header>
+      <a href="#work" class="brand" data-brand aria-label="Sổ Kỷ Niệm — Trang chủ (nhấn giữ để làm tròn trăng và chiếu sáng)">
+        <span class="brand-moon" data-brand-moon aria-hidden="true">
+          <span class="moon-aura"></span>
+          <svg class="brand-moon-svg" viewBox="0 0 100 100" focusable="false">
+            <defs>
+              <mask id="brand-moon-cut">
+                <rect x="0" y="0" width="100" height="100" fill="white" />
+                <g transform="rotate(-38 50 50) translate(11 0)">
+                  <path
+                    class="moon-engraving"
+                    data-moon-engraving
+                    d="M36.5 26 Q19 50 36.5 74 Q24 50 36.5 26 Z"
+                    fill="black"
+                  />
+                  <circle
+                    class="moon-shadow-cut"
+                    data-moon-shadow
+                    cx="72"
+                    cy="50"
+                    r="33"
+                    fill="black"
+                  />
+                </g>
+              </mask>
+            </defs>
+            <g mask="url(#brand-moon-cut)">
+              <g transform="rotate(-38 50 50) translate(11 0)">
+                <circle cx="52" cy="50" r="39" fill="currentColor" />
+              </g>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-label-track" aria-hidden="false">
+          <span class="brand-label" data-brand-label>Sổ Kỷ Niệm</span>
+        </span>
+      </a>
+      <nav aria-label="Điều hướng chính">
+        <button
+          type="button"
+          class="audio-quick-btn"
+          data-audio-toggle
+          hidden
+          aria-label="Phát hoặc tạm dừng nhạc nền"
+          title="Nhạc nền"
+        >
+          <span data-audio-quick-icon aria-hidden="true">♪</span>
+        </button>
+        <button
+          type="button"
+          class="top-menu-btn"
+          data-toggle-top-menu
+          aria-expanded="false"
+          aria-controls="top-menu-drawer"
+          aria-label="Mở menu"
+          title="Menu"
+        >
+          <span class="menu-bars" aria-hidden="true"><i></i><i></i></span>
+        </button>
+      </nav>
+    </header>
+    <section
+      id="milestone-timers"
+      class="milestone-bar"
+      data-milestone-bar
+      aria-label="Đồng hồ mốc thời gian"
+      hidden
+    ></section>
+    <div class="top-menu-backdrop" data-menu-backdrop hidden></div>
+    <aside
+      id="top-menu-drawer"
+      class="top-menu-drawer"
+      data-top-menu-drawer
+      role="dialog"
+      aria-modal="true"
+      aria-label="Menu cá nhân, nhạc nền và giao diện"
+      hidden
+    ></aside>
+    <main tabindex="-1">
+      <noscript>
+        <h1>Sổ Kỷ Niệm</h1>
+        Vui lòng bật JavaScript để xem và đăng tải các bộ ảnh kỷ niệm.
+      </noscript>
+    </main>
+    <div class="case-fab-dock" role="navigation" data-case-fab aria-label="Điều hướng kỷ niệm" hidden></div>
+    <dialog aria-label="Xem ảnh kỷ niệm lớn">
+      <div class="dialog-top">
+        <span class="zoom-count"></span>
+        <button type="button" data-close>Đóng ×</button>
+      </div>
+      <img alt="" />
+      <div class="dialog-bottom">
+        <button type="button" data-photo="-1" aria-label="Ảnh trước">←</button>
+        <span role="status"></span>
+        <button type="button" data-photo="1" aria-label="Ảnh tiếp theo">→</button>
+      </div>
+    </dialog>
+  </body>
+</html>

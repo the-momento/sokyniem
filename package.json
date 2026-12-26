@@ -1,0 +1,15 @@
+{
+  "name": "tamsin-kell-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "lint": "node --check build.mjs && node --check server.mjs && node --check letters.js && node --check themes.js && node --check storage.js && node --check grids.js && node --check editorial.js && node --check projects.js && node --check proofs.js && node --check spreads.js && node --check studio.js && node --check circle.js && node --check portfolio.js"
+  },
+  "devDependencies": {}
+}
